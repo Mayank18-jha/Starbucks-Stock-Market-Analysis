@@ -146,7 +146,8 @@ These calculations help transform historical stock data into meaningful financia
 
 ## 📷 Dashboard Preview
 
-![Starbucks Stock Market Analysis Dashboard](Dashboard/Dashboard_Screenshot.png)
+<img width="1322" height="733" alt="Screenshot 2026-12-18 132446" src="https://github.com/user-attachments/assets/b7eac927-e11d-4c08-acce-8fde8f604be0" />
+
 
 ## 💡 Key Analytical Insights
 
